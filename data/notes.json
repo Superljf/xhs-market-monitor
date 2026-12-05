@@ -1,1303 +1,1832 @@
 {
-  "snapshot_at": "2026-12-05T14:55:00+08:00",
+  "snapshot_at": "2026-12-05T15:50:36+08:00",
   "timezone": "Asia/Shanghai",
   "disclaimer": "本页是舆论观察，不是投资建议。数据为公开可见内容的抽样快照，不是某个板块的全量数据。",
   "notes": [
     {
-      "id": "6b126bc4000000001203e816",
-      "title": "突发大跳水，洗盘还是变盘？",
-      "author": "洪帮主爱骑牛",
+      "id": "demo202612051550360145726",
+      "title": "放量超5000股下跌！谁在护盘",
+      "author": "固收小课堂",
       "account_type": "个人",
-      "published": "2026-12-04 15:29",
-      "likes": 372,
-      "summary": "视频帖。把周五急跌写成洗盘还是变盘，并预告 12 月 7 日当周研判。赞数是这批里最高的一条。",
-      "url": "https://www.xiaohongshu.com/explore/6b126bc4000000001203e816",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」综合流"
-    },
-    {
-      "id": "6b1279a700000000130057dd",
-      "title": "全球股市跳水，又咋了",
-      "author": "柒明东东财经",
-      "account_type": "个人",
-      "published": "2026-12-04 16:28",
-      "likes": 136,
-      "summary": "视频帖。把当日行情放在全球股市跳水的框架里，讨论焦点是外盘与科技成长杀跌如何传导。",
-      "url": "https://www.xiaohongshu.com/explore/6b1279a700000000130057dd",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b13758e000000000a03eb60",
-      "title": "反弹或已结束",
-      "author": "麒麟",
-      "account_type": "个人",
-      "published": "2026-12-05 上午",
-      "likes": 16,
-      "summary": "认为今年各类资产跌幅已偏深，建议耐心等均值回归。标题偏空，正文偏于等待。评论区有人说只是中场休息。这是本批唯一完整展开的评论区。",
-      "url": "https://www.xiaohongshu.com/explore/6b13758e000000000a03eb60",
-      "topics": [
-        "A股",
-        "美股/外盘"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」「A股」"
-    },
-    {
-      "id": "6b12c5ce000000001401b60d",
-      "title": "12.4 复盘 3580 是这波反弹的生死线",
-      "author": "哞哞研究员",
-      "account_type": "个人",
-      "published": "2026-12-04 23:16",
-      "likes": 13,
-      "summary": "把 3580 写成这波反弹生死线，守不住则反弹或转弱；破 3455 的节奏会加快。对周一给出三种路径，策略明确写观望。",
-      "url": "https://www.xiaohongshu.com/explore/6b12c5ce000000001401b60d",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」综合与最新流"
-    },
-    {
-      "id": "6b127f3e000000001203bcd2",
-      "title": "放量2万亿超5000股下跌！谁在护盘",
-      "author": "Tristan(思想者)",
-      "account_type": "个人",
-      "published": "2026-12-04 16:52",
-      "likes": 3,
-      "summary": "记录 12 月 4 日沪指跌 1.24%、创业板跌 4.48%，成交约 2.04 万亿，5096 只个股下跌。将原因归于海外 AI 利空，称白酒、银行逆势护盘。",
-      "url": "https://www.xiaohongshu.com/explore/6b127f3e000000001203bcd2",
+      "published": "2026-12-05 15:44",
+      "likes": 38,
+      "summary": "成长杀跌，白酒银行逆势，归因海外 AI 利空。",
+      "url": "",
       "topics": [
         "A股",
         "美股/外盘"
       ],
       "sentiment": "偏空",
-      "source": "搜索「A股」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b136f7a000000000d006675",
-      "title": "本人继续满仓， 技术线看还未出现减仓信号",
-      "author": "炒股养公司",
-      "account_type": "个人",
-      "published": "2026-12-05",
-      "likes": 24,
-      "summary": "把当前看成 B 浪反弹的良性回踩，自己继续满仓，观察 3674 点；同时说已出现禁止买入信号，不鼓励新开仓。",
-      "url": "https://www.xiaohongshu.com/explore/6b136f7a000000000d006675",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏多",
-      "source": "搜索「股市」最新+一周内"
-    },
-    {
-      "id": "6b12e6960000000009015ae2",
-      "title": "周五A股集体跳水！成长赛道杀跌，资金扎堆防",
-      "author": "马埃文",
-      "account_type": "个人",
-      "published": "2026-12-04 晚",
-      "likes": 4,
-      "summary": "视频帖。观点清楚：成长赛道杀跌，资金往防御板块集中。",
-      "url": "https://www.xiaohongshu.com/explore/6b12e6960000000009015ae2",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「A股」"
-    },
-    {
-      "id": "6b126dcb000000000b004c87",
-      "title": "下周一收红K📈",
-      "author": "峰哥观市",
-      "account_type": "个人",
-      "published": "2026-12-04 15:37",
-      "likes": 74,
-      "summary": "短帖标题明确看多 12 月 7 日（周一）收红。缺少论证细节，按标题归为偏多。",
-      "url": "https://www.xiaohongshu.com/explore/6b126dcb000000000b004c87",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏多",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b12cea0000000001600966f",
-      "title": "3618点最后警告 12-7A股走势3大预判",
-      "author": "周伯通复盘",
-      "account_type": "个人",
-      "published": "2026-12-05",
-      "likes": 72,
-      "summary": "视频帖。标题把 3618 点写成最后警告，并对 12 月 7 日走势做预判；三大预判的文字条目未在网页上展开。",
-      "url": "https://www.xiaohongshu.com/explore/6b12cea0000000001600966f",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「A股」"
-    },
-    {
-      "id": "6b129cd4000000000f032cfb",
-      "title": "12月4日又大跌，反弹趋势结束了吗？",
-      "author": "虾仁瓜子Max",
-      "account_type": "个人",
-      "published": "2026-12-04 18:58",
-      "likes": 17,
-      "summary": "标题把周五大跌与反弹趋势是否结束写成问句，和当天主流讨论一致。详情页未抓到大段正文。",
-      "url": "https://www.xiaohongshu.com/explore/6b129cd4000000000f032cfb",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b128ca2000000001300af85",
-      "title": "沪指跌1.24%，A股尾盘放量",
-      "author": "知几",
-      "account_type": "个人",
-      "published": "2026-12-04 17:49",
-      "likes": 1,
-      "summary": "简短的个人行情记录：沪指跌 1.24%、尾盘放量。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b128ca2000000001300af85",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「A股」"
-    },
-    {
-      "id": "6b123be70000000014021bd2",
-      "title": "今天没有贪婪，但是恐慌了",
-      "author": "闲云☁",
-      "account_type": "个人",
-      "published": "2026-12-04 12:04",
-      "likes": 1,
-      "summary": "周五盘中的个人情绪记录：自称没有贪婪，但已经恐慌。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b123be70000000014021bd2",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b12e731000000000b007356",
-      "title": "空仓好久了！还没有看到机会！",
-      "author": "余轩yxyx",
-      "account_type": "个人",
-      "published": "2026-12-04 晚",
-      "likes": 0,
-      "summary": "个人空仓表态：已经空仓很久，仍觉得没有机会。与「继续满仓」形成对照。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b12e731000000000b007356",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「股市」最新流"
-    },
-    {
-      "id": "6b12ccc9000000000401b96e",
-      "title": "这段时间股市反弹，趁机捞了点红利",
-      "author": "阿基碎碎念",
-      "account_type": "个人",
-      "published": "2026-12-04 22:23",
-      "likes": 0,
-      "summary": "标题显示作者在本轮反弹中兑现了部分红利，偏防守而不是追涨成长。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b12ccc9000000000401b96e",
-      "topics": [
-        "A股",
-        "流动性"
-      ],
-      "sentiment": "中性",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b12e17900000000160092ec",
-      "title": "OpenAI营收不及预期，带崩全球股市！",
-      "author": "投资者老丁",
-      "account_type": "个人",
-      "published": "2026-12-04 23:51",
-      "likes": 1,
-      "summary": "标题把全球股市下跌的原因直接写成 OpenAI 营收不及预期。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b12e17900000000160092ec",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b12cf96000000000a03f026",
-      "title": "美股开盘行情分化，AI芯片板块迎来大幅下挫",
-      "author": "天道酬勤干就完了",
-      "account_type": "个人",
-      "published": "2026-12-04 22:35",
-      "likes": 8,
-      "summary": "标题描述美股开盘分化、AI 芯片板块大幅下挫，与 A 股成长板块净流出的个人复盘相互印证。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b12cf96000000000a03f026",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「股市」"
-    },
-    {
-      "id": "6b12d928000000002501fd99",
-      "title": "非农顶住了，结果又被达子带崩了",
-      "author": "瘫瘫鱼の百万纳指投资计划",
-      "account_type": "个人",
-      "published": "2026-12-04 23:15",
-      "likes": 7,
-      "summary": "称非农数据「顶住了」，但行情仍被外盘带崩。属于个人美股日记式吐槽，情绪偏无奈。详情页未展开长文。",
-      "url": "https://www.xiaohongshu.com/explore/6b12d928000000002501fd99",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「股市」最新流"
-    },
-    {
-      "id": "6b12887a000000000902d146",
-      "title": "📅 12.04 债市复盘｜震荡拉扯日",
-      "author": "灿灿锦禾",
-      "account_type": "个人",
-      "published": "2026-12-04 17:31",
-      "likes": 5,
-      "summary": "称资金面宽松、短端稳，但长端「有钱但涨不动」。结论是短债更稳、长久期波动更明显，来回反复是常态，要看自己的久期。",
-      "url": "https://www.xiaohongshu.com/explore/6b12887a000000000902d146",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「债市」"
-    },
-    {
-      "id": "6b1290fe0000000013008130",
-      "title": "网红债基金信民兴暴跌复盘｜纯债≠保本",
-      "author": "舒克的理财日记",
-      "account_type": "个人",
-      "published": "2026-12-04 18:07",
-      "likes": 22,
-      "summary": "复盘金信民兴近期大回撤与赎回负反馈，称本轮最大回撤约 9.3%。导火索之一写成国债利息免税传闻扰动。结尾强调纯债不等于保本。",
-      "url": "https://www.xiaohongshu.com/explore/6b1290fe0000000013008130",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「债市」"
-    },
-    {
-      "id": "6b0f8cdd000000001f01ecef",
-      "title": "清仓第二只债基：信用下沉，修复乏力",
-      "author": "冬天的黑夜",
-      "account_type": "个人",
-      "published": "2026-12-03",
-      "likes": 10,
-      "summary": "个人债基调仓日记：清仓第二只信用债基，认为 10–11 月这波调整超出预期，修复很弱，更看重回撤后的修复能力。",
-      "url": "https://www.xiaohongshu.com/explore/6b0f8cdd000000001f01ecef",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「债市」"
-    },
-    {
-      "id": "6b126c610000000013007ecb",
-      "title": "关口遇阻，利率债震荡",
-      "author": "Bool资本不眠",
-      "account_type": "个人",
-      "published": "2026-12-04 15:31",
-      "likes": 15,
-      "summary": "记录 10Y、30Y 国债一度下破 1.55%、2% 关口后转而震荡。认为关口上情绪谨慎，低评级信用债修复很慢。",
-      "url": "https://www.xiaohongshu.com/explore/6b126c610000000013007ecb",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「国债」"
-    },
-    {
-      "id": "6b104982000000002003550f",
-      "title": "为什么理财产品净值修复比债市修复慢",
-      "author": "潮潮",
-      "account_type": "个人",
-      "published": "2026-12-03",
-      "likes": 33,
-      "summary": "视频帖。标题观点是理财产品净值修复慢于债市，与信用债、理财修复慢的其他个人讨论相互印证。",
-      "url": "https://www.xiaohongshu.com/explore/6b104982000000002003550f",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "观望",
-      "source": "搜索「债市」"
-    },
-    {
-      "id": "6b115385000000000b00565b",
-      "title": "从股市到债市...危机的传导还要几步",
-      "author": "老孙真话财观",
-      "account_type": "个人",
-      "published": "2026-12-04 07:18",
-      "likes": 17,
-      "summary": "视频帖。可见解说「现金为王的阶段还没结束！」标题把股市调整与债市联系起来，立场偏防御、偏持币。",
-      "url": "https://www.xiaohongshu.com/explore/6b115385000000000b00565b",
-      "topics": [
-        "A股",
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "偏空",
-      "source": "搜索「债市」"
-    },
-    {
-      "id": "6b11353e000000000e000136",
-      "title": "中国国债1.55%，美国国债5.07%，全球资金到底",
-      "author": "了不起的盖瑞",
-      "account_type": "个人",
-      "published": "2026-12-04",
-      "likes": 69,
-      "summary": "视频帖。讨论中国国债 1.55% 与美国国债 5.07% 的利差，称背后是两种不同的经济和货币逻辑。不是储蓄国债攻略。",
-      "url": "https://www.xiaohongshu.com/explore/6b11353e000000000e000136",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "中性",
-      "source": "搜索「国债」"
-    },
-    {
-      "id": "6b140001000000000a01a001",
-      "title": "银行板块护盘能撑几天？",
-      "author": "南城复盘手",
-      "account_type": "个人",
-      "published": "2026-12-05 09:12",
-      "likes": 41,
-      "summary": "把周五银行逆势写成护盘信号，但仍提醒成交若持续萎缩则护盘难持续。",
-      "url": "https://www.xiaohongshu.com/explore/6b140001000000000a01a001",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140002000000000a01a002",
-      "title": "成长股杀估值，不是杀逻辑？",
+      "id": "demo202612051544500133294",
+      "title": "美联储议息前少做方向单",
       "author": "小鹿看盘",
       "account_type": "个人",
-      "published": "2026-12-05 10:05",
-      "likes": 28,
-      "summary": "认为本轮更多是风险偏好下降带来的估值压缩，不等于产业逻辑失效，但短期仍不宜加仓。",
-      "url": "https://www.xiaohongshu.com/explore/6b140002000000000a01a002",
+      "published": "2026-12-05 15:44",
+      "likes": 46,
+      "summary": "议息等事件窗口波动不可测，方向单赔率变差。建议提前降杠杆、缩小敞口，等声明与点阵图落地后再决定是否回补风险仓。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500133294",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500055402",
+      "title": "反弹或已结束",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:35",
+      "likes": 36,
+      "summary": "认为今年多类资产回撤已深，标题偏空但正文更像「耐心等均值回归」。评论区有人反驳只是中场休息，作者未给出明确加仓触发条件。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500055402",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500143242",
+      "title": "如果周一低开，我的应对规则",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:33",
+      "likes": 92,
+      "summary": "预设规则：低开不追、跌破关键位减仓、反抽不过前高继续降风险。把情绪决策改成条件触发，减少开盘半小时的慌乱操作。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500143242",
       "topics": [
         "A股"
       ],
       "sentiment": "观望",
-      "source": "样板扩充·搜索「A股」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140003000000000a01a003",
+      "id": "demo202612051544500042407",
+      "title": "资金面不紧，为何股市还是弱",
+      "author": "小鹿看盘",
+      "account_type": "个人",
+      "published": "2026-12-05 15:28",
+      "likes": 78,
+      "summary": "拆开「宽货币」与「风险偏好」：资金面宽松只能说明银行间不缺钱，不代表股市愿意加风险。作者把股市弱归因于盈利预期与情绪，而非单纯流动性。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500042407",
+      "topics": [
+        "流动性",
+        "A股",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500024822",
+      "title": "反弹或已结束",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:22",
+      "likes": 39,
+      "summary": "认为今年多类资产回撤已深，标题偏空但正文更像「耐心等均值回归」。评论区有人反驳只是中场休息，作者未给出明确加仓触发条件。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500024822",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500001602",
+      "title": "新能源链条还在去库存",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-05 15:13",
+      "likes": 34,
+      "summary": "认为中游去库存尚未结束，反弹更多是交易性机会。观察订单、库存与价格能否企稳；未确认前减少「产业链反转」式重仓。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500001602",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500099174",
+      "title": "本人继续满仓，技术线未见减仓信号",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:11",
+      "likes": 26,
+      "summary": "把自己仓位写成继续满仓，理由是技术线尚未出现减仓信号，把回撤看成良性回踩；同时强调「禁止新开仓」，只适用于已持仓者，不鼓励追高。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500099174",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500096035",
+      "title": "放量超5000股下跌！谁在护盘",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:11",
+      "likes": 40,
+      "summary": "复盘放量普跌：成长赛道跌幅居前，白酒、银行等防御板块相对抗跌。作者把主因写成海外 AI/科技利空外溢，并提醒护盘不等于趋势反转。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500096035",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500129704",
+      "title": "高股息组合周报：回撤可控",
+      "author": "量能派老李",
+      "account_type": "个人",
+      "published": "2026-12-05 15:06",
+      "likes": 31,
+      "summary": "展示高股息组合周度回撤仍小于成长组合，继续作为底仓配置。同时提醒：防守有效不等于能对冲所有系统性下跌，仍要保留现金缓冲。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500129704",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360122298",
+      "title": "英伟达财报前别追高",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-05 15:04",
+      "likes": 39,
+      "summary": "财报前波动放大，等落地再看。",
+      "url": "",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500051667",
+      "title": "ETF 净赎回说明什么",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-05 15:01",
+      "likes": 78,
+      "summary": "宽基 ETF 净赎回增加，解释为渠道与散户在降风险敞口。被动资金流出时，指数修复往往更慢，适合降低「很快 V 反」的预期。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500051667",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500111589",
+      "title": "成长赛道杀跌，资金扎堆防御",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-05 14:55",
+      "likes": 28,
+      "summary": "描述资金从高波动成长切向红利、银行等防御方向，认为短期是风险偏好下降而非单一板块故事。建议降低成长敞口，先看防御能否持续接力。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500111589",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360024080",
+      "title": "3580 是这波反弹的生死线",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-05 14:51",
+      "likes": 49,
+      "summary": "守不住则反弹转弱，策略明确写观望。",
+      "url": "",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360095160",
+      "title": "资金面不紧，为何股市还是弱",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-05 14:51",
+      "likes": 25,
+      "summary": "充裕流动性不等于风险偏好回升。",
+      "url": "",
+      "topics": [
+        "流动性",
+        "A股",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360044706",
+      "title": "纳指期货跳水，周一 A 股承压",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-05 14:49",
+      "likes": 32,
+      "summary": "隔夜期货弱，成长方向先回避。",
+      "url": "",
+      "topics": [
+        "美股/外盘",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360069844",
+      "title": "周末别焦虑，先写风险清单",
+      "author": "量能派老李",
+      "account_type": "个人",
+      "published": "2026-12-05 14:47",
+      "likes": 49,
+      "summary": "用流程代替情绪决策。",
+      "url": "",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500118255",
+      "title": "别把洗盘当反转",
+      "author": "小鹿看盘",
+      "account_type": "个人",
+      "published": "2026-12-05 14:46",
+      "likes": 35,
+      "summary": "提醒急跌后的第一根反抽常被误认作反转。给出确认清单：前低是否抬高、量能是否配合、板块扩散是否出现；未满足前维持轻仓观望。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500118255",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500028971",
+      "title": "本人继续满仓，技术线未见减仓信号",
+      "author": "仓位管理课",
+      "account_type": "个人",
+      "published": "2026-12-05 14:40",
+      "likes": 658,
+      "summary": "把自己仓位写成继续满仓，理由是技术线尚未出现减仓信号，把回撤看成良性回踩；同时强调「禁止新开仓」，只适用于已持仓者，不鼓励追高。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500028971",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360119245",
+      "title": "宽货币到宽信用还有距离",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 14:36",
+      "likes": 48,
+      "summary": "权益难单靠流动性驱动。",
+      "url": "",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500071302",
+      "title": "别把洗盘当反转",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-05 14:28",
+      "likes": 69,
+      "summary": "提醒急跌后的第一根反抽常被误认作反转。给出确认清单：前低是否抬高、量能是否配合、板块扩散是否出现；未满足前维持轻仓观望。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500071302",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500006244",
+      "title": "债市朋友圈全是赎回截图",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-05 14:25",
+      "likes": 38,
+      "summary": "社交平台赎回截图增多，本身会强化负反馈预期，进而影响净值与情绪。作者建议减少被截图情绪带着走，回到产品风险等级与久期匹配。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500006244",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360017658",
+      "title": "我加了一成底仓，赌政策托底",
+      "author": "长钱计划",
+      "account_type": "个人",
+      "published": "2026-12-05 14:23",
+      "likes": 34,
+      "summary": "小幅加防御品种，不追成长。",
+      "url": "",
+      "topics": [
+        "A股",
+        "流动性"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360109038",
+      "title": "本人继续满仓，技术线未见减仓信号",
+      "author": "家庭资产配置",
+      "account_type": "个人",
+      "published": "2026-12-05 14:23",
+      "likes": 50,
+      "summary": "看成良性回踩，自己满仓但不鼓励新开仓。",
+      "url": "",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500144966",
+      "title": "港股科技今晚也弱",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-05 14:21",
+      "likes": 42,
+      "summary": "隔夜美股科技偏弱时，港股科技与 A 股映射股容易跟跌。作者建议下调次日弹性预期，避免在弱映射里做隔夜博弈。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500144966",
+      "topics": [
+        "美股/外盘",
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo12051543017900",
+      "title": "黄金又走强，避险情绪上来了",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-05 14:14",
+      "likes": 35,
+      "summary": "黄金走强被写成避险升温信号，与股市风险偏好下降同向。含义是：资金更愿意支付保险，而不是进攻权益；权益侧宜降杠杆、控回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543017900",
+      "topics": [
+        "美股/外盘",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo202612051544500104029",
+      "title": "货基收益又下去了，闲钱去哪",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 14:12",
+      "likes": 36,
+      "summary": "货基收益走低后，作者把部分闲钱挪到短债，同时保留应急现金。重点是分层：随时要用的钱别下沉，可放 1–3 个月的钱再谈增厚收益。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500104029",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360008441",
+      "title": "短债基金继续定投中",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-05 14:09",
+      "likes": 37,
+      "summary": "现金管理替代，不追高收益。",
+      "url": "",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500037797",
+      "title": "高股息组合周报：回撤可控",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 14:06",
+      "likes": 35,
+      "summary": "展示高股息组合周度回撤仍小于成长组合，继续作为底仓配置。同时提醒：防守有效不等于能对冲所有系统性下跌，仍要保留现金缓冲。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500037797",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500015575",
       "title": "北向再流出，别急着抄底",
       "author": "仓位管理课",
       "account_type": "个人",
-      "published": "2026-12-04 20:11",
-      "likes": 55,
-      "summary": "强调北向连续流出时抄底胜率偏低，建议等放量止跌再谈。",
-      "url": "https://www.xiaohongshu.com/explore/6b140003000000000a01a003",
+      "published": "2026-12-05 14:04",
+      "likes": 52,
+      "summary": "强调北向连续净流出阶段，左侧抄底胜率偏低。给出可执行条件：等放量止跌、跌势收敛后再谈，而不是按点位盲目接飞刀。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500015575",
       "topics": [
         "A股",
         "流动性"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140004000000000a01a004",
-      "title": "红利低波还能继续拿吗",
+      "id": "demo202612051550360035920",
+      "title": "可转债跟跌比跟涨快",
       "author": "慢慢变富日记",
       "account_type": "个人",
-      "published": "2026-12-05 08:40",
-      "likes": 63,
-      "summary": "认为高波动环境下红利低波仍是防守底仓，但要接受弹性不足。",
-      "url": "https://www.xiaohongshu.com/explore/6b140004000000000a01a004",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140005000000000a01a005",
-      "title": "创业板跌破关键均线后的三种剧本",
-      "author": "K线小白笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 11:02",
-      "likes": 19,
-      "summary": "给出反抽、阴跌、加速三种路径，作者自己倾向先看反抽失败概率。",
-      "url": "https://www.xiaohongshu.com/explore/6b140005000000000a01a005",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b140006000000000a01a006",
-      "title": "周一低开高走可期？我不同意",
-      "author": "反共识观察",
-      "account_type": "个人",
-      "published": "2026-12-05 07:55",
-      "likes": 88,
-      "summary": "反驳「周一必红」情绪帖，称缺口回补前仍偏弱，建议轻仓观望。",
-      "url": "https://www.xiaohongshu.com/explore/6b140006000000000a01a006",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140007000000000a01a007",
-      "title": "白酒护盘说明资金还在场内",
-      "author": "消费赛道观察",
-      "account_type": "个人",
-      "published": "2026-12-04 21:30",
-      "likes": 34,
-      "summary": "把白酒抗跌解读为存量资金切换而非增量入场，短期中性偏多防守仓。",
-      "url": "https://www.xiaohongshu.com/explore/6b140007000000000a01a007",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b140008000000000a01a008",
-      "title": "两市成交掉到1.5万亿以下就危险",
-      "author": "量能派老李",
-      "account_type": "个人",
-      "published": "2026-12-03 16:20",
-      "likes": 47,
-      "summary": "用成交额阈值衡量情绪，认为跌破阈值后反弹质量会明显变差。",
-      "url": "https://www.xiaohongshu.com/explore/6b140008000000000a01a008",
-      "topics": [
-        "A股",
-        "流动性"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140009000000000a01a009",
-      "title": "半仓过周末，心态稳很多",
-      "author": "打工人炒股手记",
-      "account_type": "个人",
-      "published": "2026-12-05 12:18",
-      "likes": 12,
-      "summary": "个人仓位日记：从满仓降到半仓后睡眠改善，强调仓位比预测更重要。",
-      "url": "https://www.xiaohongshu.com/explore/6b140009000000000a01a009",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14000a000000000a01a00a",
-      "title": "半导体还会不会二次探底",
-      "author": "芯片跟踪员",
-      "account_type": "个人",
-      "published": "2026-12-04 19:05",
-      "likes": 26,
-      "summary": "结合外盘芯片股波动，认为国内半导体仍有二次探底可能，先看龙头是否止跌。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000a000000000a01a00a",
-      "topics": [
-        "A股",
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b14000b000000000a01a00b",
-      "title": "别把洗盘当反转",
-      "author": "趋势交易员阿周",
-      "account_type": "个人",
-      "published": "2026-12-05 09:48",
-      "likes": 91,
-      "summary": "提醒急跌后的反抽常被误认作反转，需等结构确认再加仓。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000b000000000a01a00b",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14000c000000000a01a00c",
-      "title": "我加了一成底仓，赌政策托底",
-      "author": "宏观小透明",
-      "account_type": "个人",
-      "published": "2026-12-05 13:01",
-      "likes": 38,
-      "summary": "小幅加仓防御品种，逻辑是政策托底预期，不是追成长。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000c000000000a01a00c",
-      "topics": [
-        "A股",
-        "流动性"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14000d000000000a01a00d",
-      "title": "券商股先别碰，贝塔太大",
-      "author": "波动率控仓",
-      "account_type": "个人",
-      "published": "2026-12-04 15:55",
-      "likes": 9,
-      "summary": "认为情绪市里券商弹性大但回撤也大，现阶段性价比一般。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000d000000000a01a00d",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b14000e000000000a01a00e",
-      "title": "12.5早盘情绪温度计",
-      "author": "盘口速记",
-      "account_type": "个人",
-      "published": "2026-12-05 09:35",
-      "likes": 15,
-      "summary": "用涨跌家数、炸板率、回流板块做早盘情绪速记，结论偏冷。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000e000000000a01a00e",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14000f000000000a01a00f",
-      "title": "高股息组合周报：回撤可控",
-      "author": "分红小分队",
-      "account_type": "个人",
-      "published": "2026-12-05 08:10",
-      "likes": 22,
-      "summary": "展示高股息组合周度回撤仍小于成长组合，继续作为底仓配置。",
-      "url": "https://www.xiaohongshu.com/explore/6b14000f000000000a01a00f",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140010000000000a01a010",
-      "title": "纳指期货又跳水，周一A股承压",
-      "author": "外盘联动笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 06:40",
-      "likes": 57,
-      "summary": "跟踪隔夜纳指期货波动，预计周一开盘承压，成长方向先回避。",
-      "url": "https://www.xiaohongshu.com/explore/6b140010000000000a01a010",
-      "topics": [
-        "美股/外盘",
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b140011000000000a01a011",
-      "title": "英伟达财报前别追高",
-      "author": "美股晚自习",
-      "account_type": "个人",
-      "published": "2026-12-04 22:50",
-      "likes": 44,
-      "summary": "认为财报前波动放大，短线交易胜率下降，建议等财报落地。",
-      "url": "https://www.xiaohongshu.com/explore/6b140011000000000a01a011",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b140012000000000a01a012",
-      "title": "美元走强，新兴市场一起难受",
-      "author": "全球资产雷达",
-      "account_type": "个人",
-      "published": "2026-12-04 23:40",
-      "likes": 31,
-      "summary": "把美元指数上行与新兴市场股市承压放在同一框架，偏宏观解释。",
-      "url": "https://www.xiaohongshu.com/explore/6b140012000000000a01a012",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140013000000000a01a013",
-      "title": "美债收益率回落，风险资产会喘口气？",
-      "author": "利率观察室",
-      "account_type": "个人",
-      "published": "2026-12-05 07:20",
-      "likes": 36,
-      "summary": "若美债收益率继续回落，风险资产或有喘息，但需确认不是衰退定价。",
-      "url": "https://www.xiaohongshu.com/explore/6b140013000000000a01a013",
-      "topics": [
-        "美股/外盘",
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b140014000000000a01a014",
-      "title": "欧股也在跌，不是A股独有",
-      "author": "跨境投资日记",
-      "account_type": "个人",
-      "published": "2026-12-04 18:45",
-      "likes": 14,
-      "summary": "强调本轮是全球风险偏好回落，不该只归因于国内因素。",
-      "url": "https://www.xiaohongshu.com/explore/6b140014000000000a01a014",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140015000000000a01a015",
-      "title": "黄金又创新高，避险情绪上来了",
-      "author": "贵金属追踪",
-      "account_type": "个人",
-      "published": "2026-12-05 10:22",
-      "likes": 77,
-      "summary": "黄金走强被解读为避险升温，和股市风险偏好下降同向。",
-      "url": "https://www.xiaohongshu.com/explore/6b140015000000000a01a015",
-      "topics": [
-        "美股/外盘",
-        "流动性"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140016000000000a01a016",
-      "title": "日经回调会不会拖累亚太",
-      "author": "亚太联动",
-      "account_type": "个人",
-      "published": "2026-12-04 17:10",
-      "likes": 11,
-      "summary": "关注日经回调对亚太风险偏好的外溢，短期保持谨慎。",
-      "url": "https://www.xiaohongshu.com/explore/6b140016000000000a01a016",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b140017000000000a01a017",
-      "title": "美股科技七巨头分化加剧",
-      "author": "成长股拆解",
-      "account_type": "个人",
-      "published": "2026-12-05 01:05",
-      "likes": 29,
-      "summary": "七巨头内部强弱分化，说明资金更挑业绩兑现，不再无脑追主题。",
-      "url": "https://www.xiaohongshu.com/explore/6b140017000000000a01a017",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b140018000000000a01a018",
-      "title": "VIX抬升，别和波动硬刚",
-      "author": "期权小白成长记",
-      "account_type": "个人",
-      "published": "2026-12-04 23:05",
-      "likes": 18,
-      "summary": "VIX抬升阶段建议降低杠杆与交易频率，先活下来。",
-      "url": "https://www.xiaohongshu.com/explore/6b140018000000000a01a018",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140019000000000a01a019",
-      "title": "港股科技今晚也弱",
-      "author": "港美联动笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 00:30",
-      "likes": 21,
-      "summary": "隔夜美股科技弱，预计港股科技跟跌，A股相关映射股需降预期。",
-      "url": "https://www.xiaohongshu.com/explore/6b140019000000000a01a019",
-      "topics": [
-        "美股/外盘",
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「美股」"
-    },
-    {
-      "id": "6b14001a000000000a01a01a",
-      "title": "原油回落缓解一点通胀担忧",
-      "author": "商品与宏观",
-      "account_type": "个人",
-      "published": "2026-12-03 21:15",
-      "likes": 8,
-      "summary": "原油回落短期缓和通胀担忧，但对股市情绪改善有限。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001a000000000a01a01a",
-      "topics": [
-        "美股/外盘"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14001b000000000a01a01b",
-      "title": "短债基金继续定投中",
-      "author": "稳健理财笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 11:40",
-      "likes": 52,
-      "summary": "在波动市里继续定投短债，目标是现金管理替代，不追求高收益。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001b000000000a01a01b",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b14001c000000000a01a01c",
-      "title": "30年国债波动太大，普通人慎碰",
-      "author": "久期管理",
-      "account_type": "个人",
-      "published": "2026-12-04 16:40",
-      "likes": 39,
-      "summary": "提醒长久期利率债波动接近权益，不适合当「稳健」产品。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001c000000000a01a01c",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「国债」"
-    },
-    {
-      "id": "6b14001d000000000a01a01d",
-      "title": "信用债修复需要时间，别急着抄底",
-      "author": "固收小课堂",
-      "account_type": "个人",
-      "published": "2026-12-05 09:00",
-      "likes": 27,
-      "summary": "信用债修复慢于利率债，赎回负反馈未完全结束前不建议一把梭。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001d000000000a01a01d",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b14001e000000000a01a01e",
-      "title": "理财破净后怎么沟通客户",
-      "author": "银行理财观察",
-      "account_type": "自媒体",
-      "published": "2026-12-03 14:22",
-      "likes": 66,
-      "summary": "讨论破净沟通话术与产品分层，强调预期管理比硬扛更重要。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001e000000000a01a01e",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b14001f000000000a01a01f",
-      "title": "国债逆回购利率掉下去了",
-      "author": "周末资金去哪",
-      "account_type": "个人",
-      "published": "2026-12-05 14:10",
-      "likes": 17,
-      "summary": "记录逆回购利率回落，认为短期资金面并不紧，但风险偏好仍弱。",
-      "url": "https://www.xiaohongshu.com/explore/6b14001f000000000a01a01f",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「国债」"
-    },
-    {
-      "id": "6b140020000000000a01a020",
-      "title": "可转债跟跌比跟涨快",
-      "author": "转债猎人",
-      "account_type": "个人",
-      "published": "2026-12-04 15:48",
-      "likes": 23,
-      "summary": "本轮转债跟跌迅速、反弹犹豫，说明股债跷跷板并不自动生效。",
-      "url": "https://www.xiaohongshu.com/explore/6b140020000000000a01a020",
+      "published": "2026-12-05 14:02",
+      "likes": 25,
+      "summary": "股债跷跷板并不自动生效。",
+      "url": "",
       "topics": [
         "债市/国债",
         "A股"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「债市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140021000000000a01a021",
-      "title": "地方债供给高峰来了怎么办",
-      "author": "利率债日历",
-      "account_type": "个人",
-      "published": "2026-12-05 08:55",
-      "likes": 20,
-      "summary": "关注供给高峰对长端利率的压制，建议缩短久期或分批买入。",
-      "url": "https://www.xiaohongshu.com/explore/6b140021000000000a01a021",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「国债」"
-    },
-    {
-      "id": "6b140022000000000a01a022",
-      "title": "货基收益率又下去了，怎么办",
-      "author": "闲钱去处",
-      "account_type": "个人",
-      "published": "2026-12-03 19:30",
-      "likes": 48,
-      "summary": "货基收益走低后，作者把部分闲钱挪到短债，但仍保留应急现金。",
-      "url": "https://www.xiaohongshu.com/explore/6b140022000000000a01a022",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b140023000000000a01a023",
-      "title": "债基回撤后，我改成周定投",
-      "author": "定投实验员",
-      "account_type": "个人",
-      "published": "2026-12-04 12:25",
-      "likes": 35,
-      "summary": "把一次性买入改成周定投，降低择时压力，接受修复需要时间。",
-      "url": "https://www.xiaohongshu.com/explore/6b140023000000000a01a023",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b140024000000000a01a024",
-      "title": "利率下行空间还有多大",
-      "author": "宏观债研读后感",
-      "account_type": "个人",
-      "published": "2026-12-05 10:50",
-      "likes": 42,
-      "summary": "讨论长端利率进一步下行的空间与阻力，结论偏中性，等待更多数据。",
-      "url": "https://www.xiaohongshu.com/explore/6b140024000000000a01a024",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「国债」"
-    },
-    {
-      "id": "6b140025000000000a01a025",
-      "title": "同业存单利率回落，银行负债压力缓一点",
-      "author": "银行负债观察",
-      "account_type": "个人",
-      "published": "2026-12-04 11:10",
-      "likes": 13,
-      "summary": "存单利率回落被视作银行负债压力缓和信号，对短端债偏友好。",
-      "url": "https://www.xiaohongshu.com/explore/6b140025000000000a01a025",
-      "topics": [
-        "债市/国债",
-        "流动性"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b140026000000000a01a026",
-      "title": "别把债基当存款",
-      "author": "风险提示贴",
-      "account_type": "个人",
-      "published": "2026-12-05 12:40",
-      "likes": 102,
-      "summary": "再次强调净值化产品有回撤，适合作为组合一部分而非存款替代。",
-      "url": "https://www.xiaohongshu.com/explore/6b140026000000000a01a026",
-      "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b140027000000000a01a027",
-      "title": "资金面不紧，为何股市还是弱",
-      "author": "股债跷跷板拆解",
-      "account_type": "个人",
-      "published": "2026-12-05 11:25",
-      "likes": 59,
-      "summary": "指出流动性充裕不等于风险偏好回升，股市弱主因是盈利与情绪。",
-      "url": "https://www.xiaohongshu.com/explore/6b140027000000000a01a027",
-      "topics": [
-        "流动性",
-        "A股",
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「流动性」"
-    },
-    {
-      "id": "6b140028000000000a01a028",
-      "title": "社融数据前，现金仓位留足",
-      "author": "数据日历交易",
-      "account_type": "个人",
-      "published": "2026-12-04 09:40",
-      "likes": 16,
-      "summary": "重要数据公布前降低敞口，保留现金以应对双向波动。",
-      "url": "https://www.xiaohongshu.com/explore/6b140028000000000a01a028",
-      "topics": [
-        "流动性",
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「流动性」"
-    },
-    {
-      "id": "6b140029000000000a01a029",
-      "title": "赎回潮如果再来一轮会怎样",
-      "author": "负反馈推演",
-      "account_type": "个人",
-      "published": "2026-12-03 22:05",
-      "likes": 45,
-      "summary": "推演理财/债基二次赎回对信用利差和股市情绪的冲击路径。",
-      "url": "https://www.xiaohongshu.com/explore/6b140029000000000a01a029",
-      "topics": [
-        "流动性",
-        "债市/国债"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「债市」"
-    },
-    {
-      "id": "6b14002a000000000a01a02a",
-      "title": "央行态度比一天行情更重要",
-      "author": "政策市笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 08:00",
-      "likes": 70,
-      "summary": "强调观察公开市场操作与表态，比盯盘面涨跌更能定仓位框架。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002a000000000a01a02a",
-      "topics": [
-        "流动性"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「流动性」"
-    },
-    {
-      "id": "6b14002b000000000a01a02b",
-      "title": "融资余额下降，杠杆资金在撤退",
-      "author": "两融跟踪",
-      "account_type": "个人",
-      "published": "2026-12-04 18:20",
-      "likes": 24,
-      "summary": "融资余额回落被视为风险偏好下降证据，短线偏谨慎。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002b000000000a01a02b",
-      "topics": [
-        "流动性",
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14002c000000000a01a02c",
-      "title": "ETF净赎回说明什么",
+      "id": "demo202612051544500133625",
+      "title": "突发大跳水，洗盘还是变盘？",
       "author": "被动资金观察",
       "account_type": "个人",
-      "published": "2026-12-05 13:30",
-      "likes": 33,
-      "summary": "宽基ETF净赎回增加，解释为散户与渠道风险偏好回落。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002c000000000a01a02c",
+      "published": "2026-12-05 13:47",
+      "likes": 42,
+      "summary": "视频帖。把当日急跌写成「洗盘还是变盘」两种路径，并给出观察位与下周验证点；作者倾向先不急着下结论，等量能和结构一起确认。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500133625",
       "topics": [
-        "流动性",
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo12051543067193",
+      "title": "可转债跟跌比跟涨快",
+      "author": "量能派老李",
+      "account_type": "个人",
+      "published": "2026-12-05 13:45",
+      "likes": 75,
+      "summary": "本轮转债表现出「跟跌迅速、反弹犹豫」，说明股债跷跷板不会自动生效。对转债仓位建议降低弹性预期，先看正股是否止跌。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543067193",
+      "topics": [
+        "债市/国债",
         "A股"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「流动性」"
+      "source": "本地样板刷新"
     },
     {
-      "id": "6b14002d000000000a01a02d",
-      "title": "货币宽松到信用扩张还有距离",
-      "author": "信用脉冲",
+      "id": "demo202612051550360139218",
+      "title": "周末别焦虑，先写风险清单",
+      "author": "量能派老李",
       "account_type": "个人",
-      "published": "2026-12-04 10:15",
-      "likes": 40,
-      "summary": "认为宽货币尚未顺畅传导到宽信用，权益行情难单靠流动性驱动。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002d000000000a01a02d",
-      "topics": [
-        "流动性",
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「流动性」"
-    },
-    {
-      "id": "6b14002e000000000a01a02e",
-      "title": "我把股票仓降到30%，债和现金补上",
-      "author": "家庭资产配置",
-      "account_type": "个人",
-      "published": "2026-12-05 15:00",
-      "likes": 84,
-      "summary": "个人再平衡案例：降权益、提债券与现金，目标是降低组合回撤。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002e000000000a01a02e",
-      "topics": [
-        "流动性",
-        "A股",
-        "债市/国债"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b14002f000000000a01a02f",
-      "title": "周末别焦虑，做一张风险清单",
-      "author": "交易心理笔记",
-      "account_type": "个人",
-      "published": "2026-12-05 16:20",
-      "likes": 50,
-      "summary": "建议把外盘、政策、持仓弱点写成清单，用流程代替情绪决策。",
-      "url": "https://www.xiaohongshu.com/explore/6b14002f000000000a01a02f",
+      "published": "2026-12-05 13:42",
+      "likes": 23,
+      "summary": "用流程代替情绪决策。",
+      "url": "",
       "topics": [
         "A股"
       ],
       "sentiment": "中性",
-      "source": "样板扩充·搜索「股市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140030000000000a01a030",
-      "title": "如果周一低开，我的应对规则",
-      "author": "规则化交易",
+      "id": "demo202612051544500127582",
+      "title": "AI 主题退潮，先挤估值水分",
+      "author": "量能派老李",
       "account_type": "个人",
-      "published": "2026-12-05 17:05",
-      "likes": 61,
-      "summary": "预设低开不追、跌破关键位减仓、反抽不过减仓等规则，减少临盘慌乱。",
-      "url": "https://www.xiaohongshu.com/explore/6b140030000000000a01a030",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b140031000000000a01a031",
-      "title": "新能源车链条还在去库存",
-      "author": "产业链调研摘抄",
-      "account_type": "个人",
-      "published": "2026-12-03 15:40",
-      "likes": 19,
-      "summary": "认为中游去库存未结束，反弹多为交易性机会。",
-      "url": "https://www.xiaohongshu.com/explore/6b140031000000000a01a031",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "偏空",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b140032000000000a01a032",
-      "title": "医药防守属性回来了吗",
-      "author": "医药仓位日记",
-      "account_type": "个人",
-      "published": "2026-12-04 14:05",
-      "likes": 25,
-      "summary": "部分医药标的抗跌，但分化大，不能一刀切看多。",
-      "url": "https://www.xiaohongshu.com/explore/6b140032000000000a01a032",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「股市」"
-    },
-    {
-      "id": "6b140033000000000a01a033",
-      "title": "地产链脉冲行情别追",
-      "author": "周期品提醒",
-      "account_type": "个人",
-      "published": "2026-12-05 09:20",
-      "likes": 14,
-      "summary": "政策预期驱动的脉冲行情难持续，建议不追高。",
-      "url": "https://www.xiaohongshu.com/explore/6b140033000000000a01a033",
-      "topics": [
-        "A股"
-      ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「A股」"
-    },
-    {
-      "id": "6b140034000000000a01a034",
-      "title": "AI应用落地慢，估值先挤水分",
-      "author": "主题投资冷静期",
-      "account_type": "个人",
-      "published": "2026-12-04 20:40",
-      "likes": 37,
-      "summary": "主题退潮期优先看现金流与订单，而不是故事。",
-      "url": "https://www.xiaohongshu.com/explore/6b140034000000000a01a034",
+      "published": "2026-12-05 13:42",
+      "likes": 52,
+      "summary": "主题退潮期优先看订单、现金流与指引兑现，而不是叙事。估值挤压阶段波动大，适合降低主题仓、提高对业绩能见度的要求。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500127582",
       "topics": [
         "A股",
         "美股/外盘"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「股市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140035000000000a01a035",
-      "title": "指数基金定投先不停",
-      "author": "长钱计划",
+      "id": "demo202612051544500066247",
+      "title": "白酒护盘说明资金还在场内",
+      "author": "小鹿看盘",
       "account_type": "个人",
-      "published": "2026-12-05 07:45",
-      "likes": 96,
-      "summary": "长期定投者不因单周波动停扣，但承认短期账面回撤难受。",
-      "url": "https://www.xiaohongshu.com/explore/6b140035000000000a01a035",
+      "published": "2026-12-05 13:36",
+      "likes": 49,
+      "summary": "把白酒抗跌解读为存量资金切换，而非增量大举入场。对持仓含义更偏防守：场内资金没走光，但进攻性机会仍要等风险偏好回升。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500066247",
       "topics": [
         "A股"
       ],
       "sentiment": "偏多",
-      "source": "样板扩充·搜索「股市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140036000000000a01a036",
-      "title": "储蓄国债额度还没放就刷没了",
-      "author": "国债抢购实录",
+      "id": "demo202612051544500081360",
+      "title": "黄金又走强，避险情绪上来了",
+      "author": "长钱计划",
       "account_type": "个人",
-      "published": "2026-12-03 10:05",
-      "likes": 120,
-      "summary": "记录线下/线上抢购体验，讨论利率下行后的配置需求。",
-      "url": "https://www.xiaohongshu.com/explore/6b140036000000000a01a036",
+      "published": "2026-12-05 13:34",
+      "likes": 35,
+      "summary": "黄金走强被写成避险升温信号，与股市风险偏好下降同向。含义是：资金更愿意支付保险，而不是进攻权益；权益侧宜降杠杆、控回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500081360",
       "topics": [
-        "债市/国债"
-      ],
-      "sentiment": "偏多",
-      "source": "样板扩充·搜索「国债」"
-    },
-    {
-      "id": "6b140037000000000a01a037",
-      "title": "企业债违约新闻又出来了",
-      "author": "信用风险速览",
-      "account_type": "个人",
-      "published": "2026-12-04 13:25",
-      "likes": 30,
-      "summary": "个案违约扰动情绪，提醒下沉信用要更挑主体。",
-      "url": "https://www.xiaohongshu.com/explore/6b140037000000000a01a037",
-      "topics": [
-        "债市/国债"
+        "美股/外盘",
+        "流动性"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「债市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140038000000000a01a038",
-      "title": "债市朋友圈全是赎回截图",
-      "author": "情绪温度计债版",
+      "id": "demo202612051544500036411",
+      "title": "美债收益率回落，风险资产喘口气？",
+      "author": "长钱计划",
       "account_type": "个人",
-      "published": "2026-12-03 18:50",
+      "published": "2026-12-05 13:31",
+      "likes": 18,
+      "summary": "若美债收益率继续回落，风险资产或有喘息，但要区分是「宽松交易」还是「衰退定价」。作者建议先观察信用利差与股市量能是否同步改善。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500036411",
+      "topics": [
+        "美股/外盘",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500088647",
+      "title": "理财净值修复比债市慢",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-05 13:10",
+      "likes": 29,
+      "summary": "解释为何理财净值修复往往慢于债市本身：估值方法、资产下沉、赎回节奏都会拖慢。对持有者更重要的是预期管理，而不是天天盯盘比价。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500088647",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360078717",
+      "title": "反弹或已结束",
+      "author": "规则化交易",
+      "account_type": "个人",
+      "published": "2026-12-05 13:04",
       "likes": 43,
-      "summary": "社交平台赎回截图增多，本身会强化负反馈预期。",
-      "url": "https://www.xiaohongshu.com/explore/6b140038000000000a01a038",
+      "summary": "跌幅已深，耐心等均值回归，评论区有人说只是中场休息。",
+      "url": "",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500017549",
+      "title": "本人继续满仓，技术线未见减仓信号",
+      "author": "被动资金观察",
+      "account_type": "个人",
+      "published": "2026-12-05 13:02",
+      "likes": 31,
+      "summary": "把自己仓位写成继续满仓，理由是技术线尚未出现减仓信号，把回撤看成良性回踩；同时强调「禁止新开仓」，只适用于已持仓者，不鼓励追高。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500017549",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500044884",
+      "title": "短债基金继续定投中",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-05 12:59",
+      "likes": 36,
+      "summary": "在波动市把短债当现金管理替代：目标是稳定与流动性，不是博资本利得。作者保留应急现金，并把定投节奏写清楚，避免一把买在回撤中段。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500044884",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360053093",
+      "title": "新能源链条还在去库存",
+      "author": "家庭资产配置",
+      "account_type": "个人",
+      "published": "2026-12-05 12:55",
+      "likes": 38,
+      "summary": "反弹多为交易性机会。",
+      "url": "",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051550360085388",
+      "title": "AI 主题退潮，先挤估值水分",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-05 12:53",
+      "likes": 27,
+      "summary": "优先看订单与现金流。",
+      "url": "",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500064323",
+      "title": "从股市到债市，现金为王还没结束",
+      "author": "被动资金观察",
+      "account_type": "个人",
+      "published": "2026-12-05 12:51",
+      "likes": 50,
+      "summary": "把股市调整与债市波动放在同一风险偏好框架，认为「现金为王」阶段尚未结束。配置上偏防御：提高现金/短债，降低权益与长久期信用。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500064323",
+      "topics": [
+        "A股",
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500104422",
+      "title": "英伟达财报前别追高",
+      "author": "小鹿看盘",
+      "account_type": "个人",
+      "published": "2026-12-05 12:50",
+      "likes": 39,
+      "summary": "财报窗口波动通常放大，短线追高赔率变差。作者建议等财报与指引落地，再看产业链映射是否出现「利空出尽」式修复。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500104422",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板追加"
+    },
+    {
+      "id": "demo202612051544500073855",
+      "title": "纯债不等于保本：债基回撤复盘",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-05 12:48",
+      "likes": 19,
+      "summary": "复盘债基回撤与赎回负反馈链条，强调净值化产品可以亏。结论：纯债可作组合一部分，但不能当存款；要匹配久期、信用下沉与可承受回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo202612051544500073855",
       "topics": [
         "债市/国债",
         "流动性"
       ],
       "sentiment": "偏空",
-      "source": "样板扩充·搜索「债市」"
+      "source": "本地样板追加"
     },
     {
-      "id": "6b140039000000000a01a039",
-      "title": "美联储议息前少做方向单",
-      "author": "事件驱动交易",
+      "id": "demo12051543059827",
+      "title": "3580 是这波反弹的生死线",
+      "author": "慢慢变富日记",
       "account_type": "个人",
-      "published": "2026-12-05 02:15",
-      "likes": 28,
-      "summary": "议息前波动不可测，建议降低杠杆、缩小敞口。",
-      "url": "https://www.xiaohongshu.com/explore/6b140039000000000a01a039",
+      "published": "2026-12-05 11:56",
+      "likes": 30,
+      "summary": "把关键整数位写成反弹强弱分界：守住则还有修复时间，失守则节奏会加快。对下一交易日给出多路径预案，策略侧明确写观望、控制仓位。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543059827",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543023345",
+      "title": "美债收益率回落，风险资产喘口气？",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-05 09:48",
+      "likes": 16,
+      "summary": "若美债收益率继续回落，风险资产或有喘息，但要区分是「宽松交易」还是「衰退定价」。作者建议先观察信用利差与股市量能是否同步改善。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543023345",
+      "topics": [
+        "美股/外盘",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543044552",
+      "title": "理财净值修复比债市慢",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-05 08:53",
+      "likes": 87,
+      "summary": "解释为何理财净值修复往往慢于债市本身：估值方法、资产下沉、赎回节奏都会拖慢。对持有者更重要的是预期管理，而不是天天盯盘比价。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543044552",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543060907",
+      "title": "债市朋友圈全是赎回截图",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-05 08:22",
+      "likes": 25,
+      "summary": "社交平台赎回截图增多，本身会强化负反馈预期，进而影响净值与情绪。作者建议减少被截图情绪带着走，回到产品风险等级与久期匹配。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543060907",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543048591",
+      "title": "英伟达财报前别追高",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-05 07:55",
+      "likes": 50,
+      "summary": "财报窗口波动通常放大，短线追高赔率变差。作者建议等财报与指引落地，再看产业链映射是否出现「利空出尽」式修复。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543048591",
       "topics": [
         "美股/外盘"
       ],
       "sentiment": "观望",
-      "source": "样板扩充·搜索「美股」"
+      "source": "本地样板刷新"
     },
     {
-      "id": "6b14003a000000000a01a03a",
-      "title": "标普若跌破关键位，全球都会抖",
-      "author": "关键位地图",
+      "id": "demo12051543069729",
+      "title": "新能源链条还在去库存",
+      "author": "规则化交易",
       "account_type": "个人",
-      "published": "2026-12-05 05:50",
-      "likes": 32,
-      "summary": "把标普关键支撑写成全球风险偏好风向标。",
-      "url": "https://www.xiaohongshu.com/explore/6b14003a000000000a01a03a",
+      "published": "2026-12-05 07:45",
+      "likes": 81,
+      "summary": "认为中游去库存尚未结束，反弹更多是交易性机会。观察订单、库存与价格能否企稳；未确认前减少「产业链反转」式重仓。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543069729",
       "topics": [
-        "美股/外盘"
+        "A股"
       ],
-      "sentiment": "观望",
-      "source": "样板扩充·搜索「美股」"
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
     },
     {
-      "id": "6b14003b000000000a01a03b",
-      "title": "人民币汇率波动对北向的影响",
-      "author": "汇率与资金流",
+      "id": "demo12051543002744",
+      "title": "资金面不紧，为何股市还是弱",
+      "author": "外盘联动笔记",
       "account_type": "个人",
-      "published": "2026-12-04 08:30",
-      "likes": 21,
-      "summary": "讨论汇率波动与北向流入流出的短期相关性，结论不稳定。",
-      "url": "https://www.xiaohongshu.com/explore/6b14003b000000000a01a03b",
+      "published": "2026-12-05 05:43",
+      "likes": 15,
+      "summary": "拆开「宽货币」与「风险偏好」：资金面宽松只能说明银行间不缺钱，不代表股市愿意加风险。作者把股市弱归因于盈利预期与情绪，而非单纯流动性。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543002744",
       "topics": [
         "流动性",
         "A股",
-        "美股/外盘"
+        "债市/国债"
       ],
-      "sentiment": "中性",
-      "source": "样板扩充·搜索「流动性」"
+      "sentiment": "观望",
+      "source": "本地样板刷新"
     },
     {
-      "id": "6b14003c000000000a01a03c",
-      "title": "周末信息过载，关掉行情软件",
-      "author": "数字排毒交易员",
+      "id": "demo12051543022235",
+      "title": "本人继续满仓，技术线未见减仓信号",
+      "author": "宏观小透明",
       "account_type": "个人",
-      "published": "2026-12-05 18:00",
-      "likes": 75,
-      "summary": "建议周末少刷恐慌内容，把计划写好比反复看盘更有用。",
-      "url": "https://www.xiaohongshu.com/explore/6b14003c000000000a01a03c",
+      "published": "2026-12-05 04:28",
+      "likes": 41,
+      "summary": "把自己仓位写成继续满仓，理由是技术线尚未出现减仓信号，把回撤看成良性回踩；同时强调「禁止新开仓」，只适用于已持仓者，不鼓励追高。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543022235",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543019484",
+      "title": "白酒护盘说明资金还在场内",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-05 03:58",
+      "likes": 38,
+      "summary": "把白酒抗跌解读为存量资金切换，而非增量大举入场。对持仓含义更偏防守：场内资金没走光，但进攻性机会仍要等风险偏好回升。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543019484",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543001701",
+      "title": "国债逆回购利率掉下去了",
+      "author": "小鹿看盘",
+      "account_type": "个人",
+      "published": "2026-12-05 03:43",
+      "likes": 30,
+      "summary": "记录逆回购利率回落，说明短期资金面并不紧；但股市仍弱，说明问题在风险偏好而非「没钱」。交易上不要把资金宽松直接等同于股市见底。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543001701",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543043488",
+      "title": "如果周一低开，我的应对规则",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-05 03:38",
+      "likes": 48,
+      "summary": "预设规则：低开不追、跌破关键位减仓、反抽不过前高继续降风险。把情绪决策改成条件触发，减少开盘半小时的慌乱操作。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543043488",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543051139",
+      "title": "地方债供给高峰来了怎么办",
+      "author": "量能派老李",
+      "account_type": "个人",
+      "published": "2026-12-05 03:32",
+      "likes": 50,
+      "summary": "关注供给高峰对长端利率的阶段性压制。应对：缩短久期、分批买入、或转向短端更稳的品种，避免在供给窗口一把拉满长久期。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543051139",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543053502",
+      "title": "周末别焦虑，先写风险清单",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-05 02:00",
+      "likes": 24,
+      "summary": "建议把外盘、持仓弱点、最坏情形与应对动作写成清单，用流程替代反复刷盘。目标不是预测周一，而是让临盘动作事先想清楚。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543053502",
       "topics": [
         "A股"
       ],
       "sentiment": "中性",
-      "source": "样板扩充·搜索「股市」"
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543070233",
+      "title": "白酒护盘说明资金还在场内",
+      "author": "量能派老李",
+      "account_type": "个人",
+      "published": "2026-12-05 00:01",
+      "likes": 52,
+      "summary": "把白酒抗跌解读为存量资金切换，而非增量大举入场。对持仓含义更偏防守：场内资金没走光，但进攻性机会仍要等风险偏好回升。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543070233",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543037421",
+      "title": "港股科技今晚也弱",
+      "author": "长钱计划",
+      "account_type": "个人",
+      "published": "2026-12-04 23:49",
+      "likes": 14,
+      "summary": "隔夜美股科技偏弱时，港股科技与 A 股映射股容易跟跌。作者建议下调次日弹性预期，避免在弱映射里做隔夜博弈。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543037421",
+      "topics": [
+        "美股/外盘",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543054121",
+      "title": "英伟达财报前别追高",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-04 23:44",
+      "likes": 40,
+      "summary": "财报窗口波动通常放大，短线追高赔率变差。作者建议等财报与指引落地，再看产业链映射是否出现「利空出尽」式修复。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543054121",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543063893",
+      "title": "宽货币到宽信用还有距离",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-04 23:25",
+      "likes": 25,
+      "summary": "认为宽货币尚未顺畅传导到宽信用，企业融资与风险偏好仍偏弱。因此权益行情很难单靠流动性驱动，需要更多信用与基本面信号。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543063893",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543057783",
+      "title": "全球股市跳水，又咋了",
+      "author": "被动资金观察",
+      "account_type": "个人",
+      "published": "2026-12-04 23:07",
+      "likes": 64,
+      "summary": "把行情放进全球风险偏好回落的框架：外盘科技成长先杀估值，再讨论对 A 股映射盘与隔夜情绪的传导，正文偏解释而非喊单。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543057783",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543038984",
+      "title": "信用债修复需要时间",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-04 21:22",
+      "likes": 48,
+      "summary": "信用债修复通常慢于利率债，尤其在赎回负反馈未结束时。建议分批、看利差收敛与净赎回是否缓和，而不是按「跌多了就该涨」一把梭。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543038984",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543036600",
+      "title": "我加了一成底仓，赌政策托底",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-04 20:30",
+      "likes": 43,
+      "summary": "小幅加仓防御品种，逻辑是政策托底预期而非追逐成长主题。作者写明仓位上限与止损思路，强调这是底仓试探，不是梭哈反弹。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543036600",
+      "topics": [
+        "A股",
+        "流动性"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543020158",
+      "title": "放量超5000股下跌！谁在护盘",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-04 19:48",
+      "likes": 17,
+      "summary": "复盘放量普跌：成长赛道跌幅居前，白酒、银行等防御板块相对抗跌。作者把主因写成海外 AI/科技利空外溢，并提醒护盘不等于趋势反转。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543020158",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543011992",
+      "title": "纳指期货跳水，周一 A 股承压",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-04 18:40",
+      "likes": 29,
+      "summary": "跟踪隔夜纳指期货走弱，预计开盘风险偏好受压，成长与映射方向先回避。建议周一先看低开幅度和回流板块，再决定是否回补仓位。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543011992",
+      "topics": [
+        "美股/外盘",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543016825",
+      "title": "下周一收红？我先半仓过",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-04 18:11",
+      "likes": 39,
+      "summary": "不参与「周一必红」情绪讨论，用半仓换睡眠质量。作者把重点放在仓位纪律：方向不确定时，先活着比猜对开盘更重要。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543016825",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543027295",
+      "title": "北向再流出，别急着抄底",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-04 17:58",
+      "likes": 24,
+      "summary": "强调北向连续净流出阶段，左侧抄底胜率偏低。给出可执行条件：等放量止跌、跌势收敛后再谈，而不是按点位盲目接飞刀。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543027295",
+      "topics": [
+        "A股",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543010879",
+      "title": "创业板跌破关键均线后的三种剧本",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-04 15:02",
+      "likes": 80,
+      "summary": "拆成反抽确认、阴跌消耗、失守后加速三种路径，并说明各自观察指标（量能、涨跌家数、龙头能否收回）。作者自己更警惕反抽失败。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543010879",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543024709",
+      "title": "半导体还会不会二次探底",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-04 14:32",
+      "likes": 39,
+      "summary": "结合外盘芯片股波动，讨论国内半导体是否还有二次探底。关键观察：龙头是否止跌放量、外盘映射是否收敛；在此之前偏防守、少做抢反弹。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543024709",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543034910",
+      "title": "美联储议息前少做方向单",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-04 13:37",
+      "likes": 37,
+      "summary": "议息等事件窗口波动不可测，方向单赔率变差。建议提前降杠杆、缩小敞口，等声明与点阵图落地后再决定是否回补风险仓。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543034910",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543061760",
+      "title": "半导体还会不会二次探底",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-04 12:56",
+      "likes": 43,
+      "summary": "结合外盘芯片股波动，讨论国内半导体是否还有二次探底。关键观察：龙头是否止跌放量、外盘映射是否收敛；在此之前偏防守、少做抢反弹。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543061760",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543013275",
+      "title": "关口遇阻，利率债震荡",
+      "author": "家庭资产配置",
+      "account_type": "个人",
+      "published": "2026-12-04 09:39",
+      "likes": 43,
+      "summary": "记录长端利率在关键关口附近拉锯：资金面未必紧，但上行阻力明显。作者建议久期与自己的持有期匹配，震荡市少做 aggresive 拉长久期。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543013275",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543039476",
+      "title": "红利低波还能继续拿吗",
+      "author": "小鹿看盘",
+      "account_type": "个人",
+      "published": "2026-12-04 09:38",
+      "likes": 23,
+      "summary": "在高波动环境下把红利低波当防守底仓：回撤通常小于成长组合，但弹性也弱。结论是「可以拿、别指望它带飞」，适合降低组合波动而不是进攻。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543039476",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543035710",
+      "title": "地方债供给高峰来了怎么办",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-04 08:35",
+      "likes": 58,
+      "summary": "关注供给高峰对长端利率的阶段性压制。应对：缩短久期、分批买入、或转向短端更稳的品种，避免在供给窗口一把拉满长久期。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543035710",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543014181",
+      "title": "反弹或已结束",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-04 08:08",
+      "likes": 27,
+      "summary": "认为今年多类资产回撤已深，标题偏空但正文更像「耐心等均值回归」。评论区有人反驳只是中场休息，作者未给出明确加仓触发条件。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543014181",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543062418",
+      "title": "纯债不等于保本：债基回撤复盘",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-04 07:38",
+      "likes": 45,
+      "summary": "复盘债基回撤与赎回负反馈链条，强调净值化产品可以亏。结论：纯债可作组合一部分，但不能当存款；要匹配久期、信用下沉与可承受回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543062418",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543000688",
+      "title": "AI 主题退潮，先挤估值水分",
+      "author": "家庭资产配置",
+      "account_type": "个人",
+      "published": "2026-12-04 04:17",
+      "likes": 74,
+      "summary": "主题退潮期优先看订单、现金流与指引兑现，而不是叙事。估值挤压阶段波动大，适合降低主题仓、提高对业绩能见度的要求。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543000688",
+      "topics": [
+        "A股",
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543047327",
+      "title": "债市朋友圈全是赎回截图",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-04 03:31",
+      "likes": 35,
+      "summary": "社交平台赎回截图增多，本身会强化负反馈预期，进而影响净值与情绪。作者建议减少被截图情绪带着走，回到产品风险等级与久期匹配。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543047327",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543026429",
+      "title": "新能源链条还在去库存",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-04 03:05",
+      "likes": 16,
+      "summary": "认为中游去库存尚未结束，反弹更多是交易性机会。观察订单、库存与价格能否企稳；未确认前减少「产业链反转」式重仓。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543026429",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543028989",
+      "title": "股票仓降到 30%，债和现金补上",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-04 00:34",
+      "likes": 75,
+      "summary": "家庭资产再平衡案例：权益降到约 30%，用短债与现金补位，目标是把组合回撤压下来。作者强调这是风险预算管理，不是对点位的精确预测。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543028989",
+      "topics": [
+        "流动性",
+        "A股",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543015129",
+      "title": "可转债跟跌比跟涨快",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-03 23:19",
+      "likes": 14,
+      "summary": "本轮转债表现出「跟跌迅速、反弹犹豫」，说明股债跷跷板不会自动生效。对转债仓位建议降低弹性预期，先看正股是否止跌。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543015129",
+      "topics": [
+        "债市/国债",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543030926",
+      "title": "融资余额下降，杠杆资金在撤退",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-03 21:35",
+      "likes": 46,
+      "summary": "把融资余额回落写成杠杆资金撤退的证据，通常对应短线风险偏好降温。含义是反弹更依赖存量博弈，进攻性行情的持续性要打折。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543030926",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543012782",
+      "title": "3580 是这波反弹的生死线",
+      "author": "仓位管理课",
+      "account_type": "个人",
+      "published": "2026-12-03 21:28",
+      "likes": 38,
+      "summary": "把关键整数位写成反弹强弱分界：守住则还有修复时间，失守则节奏会加快。对下一交易日给出多路径预案，策略侧明确写观望、控制仓位。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543012782",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543006853",
+      "title": "从股市到债市，现金为王还没结束",
+      "author": "家庭资产配置",
+      "account_type": "个人",
+      "published": "2026-12-03 21:18",
+      "likes": 44,
+      "summary": "把股市调整与债市波动放在同一风险偏好框架，认为「现金为王」阶段尚未结束。配置上偏防御：提高现金/短债，降低权益与长久期信用。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543006853",
+      "topics": [
+        "A股",
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543031170",
+      "title": "成长赛道杀跌，资金扎堆防御",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-03 20:57",
+      "likes": 94,
+      "summary": "描述资金从高波动成长切向红利、银行等防御方向，认为短期是风险偏好下降而非单一板块故事。建议降低成长敞口，先看防御能否持续接力。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543031170",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543021926",
+      "title": "周末别焦虑，先写风险清单",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-03 19:57",
+      "likes": 20,
+      "summary": "建议把外盘、持仓弱点、最坏情形与应对动作写成清单，用流程替代反复刷盘。目标不是预测周一，而是让临盘动作事先想清楚。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543021926",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543068824",
+      "title": "股票仓降到 30%，债和现金补上",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-03 19:24",
+      "likes": 47,
+      "summary": "家庭资产再平衡案例：权益降到约 30%，用短债与现金补位，目标是把组合回撤压下来。作者强调这是风险预算管理，不是对点位的精确预测。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543068824",
+      "topics": [
+        "流动性",
+        "A股",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543033742",
+      "title": "30 年国债波动太大，普通人慎碰",
+      "author": "长钱计划",
+      "account_type": "个人",
+      "published": "2026-12-03 16:03",
+      "likes": 80,
+      "summary": "提醒长久期利率债在利率上行或预期反复时，回撤可接近权益体验。不适合把「国债」简单等同稳健；普通人更适合缩短久期或选短债工具。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543033742",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543071598",
+      "title": "全球股市跳水，又咋了",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-03 16:01",
+      "likes": 9,
+      "summary": "把行情放进全球风险偏好回落的框架：外盘科技成长先杀估值，再讨论对 A 股映射盘与隔夜情绪的传导，正文偏解释而非喊单。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543071598",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543046524",
+      "title": "储蓄国债额度刷得很快",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-03 15:48",
+      "likes": 23,
+      "summary": "记录抢购体验，讨论利率下行后居民对稳健资产的配置需求仍强。提醒关注发行规则与额度节奏，别把「抢得到」误当成高收益机会。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543046524",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543018828",
+      "title": "美元走强，新兴市场一起难受",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-03 15:07",
+      "likes": 29,
+      "summary": "把美元指数上行与新兴市场承压放在同一宏观框架，解释风险资产同步回撤的原因。对交易含义：外盘偏弱阶段降低新兴市场相关敞口。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543018828",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543050804",
+      "title": "中国国债 vs 美国国债利差在说什么",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-03 14:22",
+      "likes": 59,
+      "summary": "讨论中美国债利差背后的货币与经济逻辑差异，不是储蓄国债攻略文。作者强调别用单一利差叙事做交易，要结合各自通胀与政策路径。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543050804",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543055360",
+      "title": "信用债修复需要时间",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-03 12:20",
+      "likes": 45,
+      "summary": "信用债修复通常慢于利率债，尤其在赎回负反馈未结束时。建议分批、看利差收敛与净赎回是否缓和，而不是按「跌多了就该涨」一把梭。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543055360",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543029708",
+      "title": "ETF 净赎回说明什么",
+      "author": "固收小课堂",
+      "account_type": "个人",
+      "published": "2026-12-03 11:45",
+      "likes": 101,
+      "summary": "宽基 ETF 净赎回增加，解释为渠道与散户在降风险敞口。被动资金流出时，指数修复往往更慢，适合降低「很快 V 反」的预期。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543029708",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543065449",
+      "title": "VIX 抬升，别和波动硬刚",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-03 10:05",
+      "likes": 23,
+      "summary": "VIX 抬升阶段建议降低杠杆、缩短持仓周期、减少方向性重仓。重点不是预测顶底，而是先把组合波动压到自己能睡得着的水平。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543065449",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543025666",
+      "title": "中国国债 vs 美国国债利差在说什么",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-03 09:09",
+      "likes": 42,
+      "summary": "讨论中美国债利差背后的货币与经济逻辑差异，不是储蓄国债攻略文。作者强调别用单一利差叙事做交易，要结合各自通胀与政策路径。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543025666",
+      "topics": [
+        "债市/国债"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543032586",
+      "title": "医药防守属性回来了吗",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-03 07:56",
+      "likes": 36,
+      "summary": "部分医药标的抗跌，但内部盈利与政策敏感度分化大。不能把「医药」一刀切看多，需区分真防守与主题交易，仓位上宜精选而非板块梭哈。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543032586",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543009152",
+      "title": "宽货币到宽信用还有距离",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-03 07:12",
+      "likes": 48,
+      "summary": "认为宽货币尚未顺畅传导到宽信用，企业融资与风险偏好仍偏弱。因此权益行情很难单靠流动性驱动，需要更多信用与基本面信号。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543009152",
+      "topics": [
+        "流动性",
+        "A股"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543004939",
+      "title": "短债基金继续定投中",
+      "author": "规则化交易",
+      "account_type": "个人",
+      "published": "2026-12-03 04:54",
+      "likes": 25,
+      "summary": "在波动市把短债当现金管理替代：目标是稳定与流动性，不是博资本利得。作者保留应急现金，并把定投节奏写清楚，避免一把买在回撤中段。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543004939",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543064967",
+      "title": "国债逆回购利率掉下去了",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-03 02:49",
+      "likes": 45,
+      "summary": "记录逆回购利率回落，说明短期资金面并不紧；但股市仍弱，说明问题在风险偏好而非「没钱」。交易上不要把资金宽松直接等同于股市见底。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543064967",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543003804",
+      "title": "全球股市跳水，又咋了",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-03 02:46",
+      "likes": 47,
+      "summary": "把行情放进全球风险偏好回落的框架：外盘科技成长先杀估值，再讨论对 A 股映射盘与隔夜情绪的传导，正文偏解释而非喊单。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543003804",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543058552",
+      "title": "两市成交掉阈值就危险",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-03 01:14",
+      "likes": 58,
+      "summary": "用成交额阈值衡量情绪温度：跌破后反弹往往缩量、持续性差。作者建议把「量能是否重新站上阈值」当作加减仓的辅助条件。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543058552",
+      "topics": [
+        "A股",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543008906",
+      "title": "货基收益又下去了，闲钱去哪",
+      "author": "打工人炒股手记",
+      "account_type": "个人",
+      "published": "2026-12-03 01:00",
+      "likes": 29,
+      "summary": "货基收益走低后，作者把部分闲钱挪到短债，同时保留应急现金。重点是分层：随时要用的钱别下沉，可放 1–3 个月的钱再谈增厚收益。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543008906",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543042600",
+      "title": "VIX 抬升，别和波动硬刚",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-02 23:44",
+      "likes": 42,
+      "summary": "VIX 抬升阶段建议降低杠杆、缩短持仓周期、减少方向性重仓。重点不是预测顶底，而是先把组合波动压到自己能睡得着的水平。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543042600",
+      "topics": [
+        "美股/外盘"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543056610",
+      "title": "资金面不紧，为何股市还是弱",
+      "author": "定投实验员",
+      "account_type": "个人",
+      "published": "2026-12-02 21:06",
+      "likes": 34,
+      "summary": "拆开「宽货币」与「风险偏好」：资金面宽松只能说明银行间不缺钱，不代表股市愿意加风险。作者把股市弱归因于盈利预期与情绪，而非单纯流动性。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543056610",
+      "topics": [
+        "流动性",
+        "A股",
+        "债市/国债"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543052301",
+      "title": "黄金又走强，避险情绪上来了",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-02 20:15",
+      "likes": 83,
+      "summary": "黄金走强被写成避险升温信号，与股市风险偏好下降同向。含义是：资金更愿意支付保险，而不是进攻权益；权益侧宜降杠杆、控回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543052301",
+      "topics": [
+        "美股/外盘",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543045329",
+      "title": "突发大跳水，洗盘还是变盘？",
+      "author": "规则化交易",
+      "account_type": "个人",
+      "published": "2026-12-02 20:09",
+      "likes": 38,
+      "summary": "视频帖。把当日急跌写成「洗盘还是变盘」两种路径，并给出观察位与下周验证点；作者倾向先不急着下结论，等量能和结构一起确认。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543045329",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543049145",
+      "title": "两市成交掉阈值就危险",
+      "author": "利率观察室",
+      "account_type": "个人",
+      "published": "2026-12-02 19:22",
+      "likes": 89,
+      "summary": "用成交额阈值衡量情绪温度：跌破后反弹往往缩量、持续性差。作者建议把「量能是否重新站上阈值」当作加减仓的辅助条件。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543049145",
+      "topics": [
+        "A股",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543040208",
+      "title": "指数基金定投先不停",
+      "author": "宏观小透明",
+      "account_type": "个人",
+      "published": "2026-12-02 19:17",
+      "likes": 46,
+      "summary": "长期定投者不因单周波动停扣，同时承认账面回撤难受。建议把定投与「短线仓」分开：长钱按计划执行，短线仓才用规则做择时。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543040208",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543066438",
+      "title": "红利低波还能继续拿吗",
+      "author": "南城复盘手",
+      "account_type": "个人",
+      "published": "2026-12-02 18:48",
+      "likes": 27,
+      "summary": "在高波动环境下把红利低波当防守底仓：回撤通常小于成长组合，但弹性也弱。结论是「可以拿、别指望它带飞」，适合降低组合波动而不是进攻。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543066438",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "中性",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543041236",
+      "title": "高股息组合周报：回撤可控",
+      "author": "仓位管理课",
+      "account_type": "个人",
+      "published": "2026-12-02 18:14",
+      "likes": 38,
+      "summary": "展示高股息组合周度回撤仍小于成长组合，继续作为底仓配置。同时提醒：防守有效不等于能对冲所有系统性下跌，仍要保留现金缓冲。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543041236",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "偏多",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543007404",
+      "title": "别把洗盘当反转",
+      "author": "外盘联动笔记",
+      "account_type": "个人",
+      "published": "2026-12-02 17:08",
+      "likes": 27,
+      "summary": "提醒急跌后的第一根反抽常被误认作反转。给出确认清单：前低是否抬高、量能是否配合、板块扩散是否出现；未满足前维持轻仓观望。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543007404",
+      "topics": [
+        "A股"
+      ],
+      "sentiment": "观望",
+      "source": "本地样板刷新"
+    },
+    {
+      "id": "demo12051543005387",
+      "title": "纯债不等于保本：债基回撤复盘",
+      "author": "慢慢变富日记",
+      "account_type": "个人",
+      "published": "2026-12-02 17:07",
+      "likes": 18,
+      "summary": "复盘债基回撤与赎回负反馈链条，强调净值化产品可以亏。结论：纯债可作组合一部分，但不能当存款；要匹配久期、信用下沉与可承受回撤。",
+      "url": "https://www.xiaohongshu.com/explore/demo12051543005387",
+      "topics": [
+        "债市/国债",
+        "流动性"
+      ],
+      "sentiment": "偏空",
+      "source": "本地样板刷新"
     }
   ]
 }

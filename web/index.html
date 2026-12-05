@@ -16,6 +16,13 @@
 
     <section class="metrics" id="metrics" aria-label="快照概览"></section>
 
+    <section class="buzz" aria-label="社区在聊什么">
+      <p class="section-label">社区在聊什么 · 股市 / 债券</p>
+      <p id="buzz-vibe" class="buzz-vibe"></p>
+      <div id="buzz-tags" class="buzz-tags"></div>
+      <ol id="buzz-hot" class="buzz-hot"></ol>
+    </section>
+
     <section class="toolbar" aria-label="筛选">
       <div class="filters" id="topic-filters"></div>
       <div class="filters" id="sentiment-filters"></div>
@@ -45,7 +52,7 @@
     </section>
 
     <footer class="foot">
-      <p>本地工具：用 <code>python scripts/serve.py</code> 打开本页，配置 <code>.env</code> 后点「刷新」拉取最新；也可运行 <code>python scripts/collect.py</code>。</p>
+      <p>本地工具：用 <code>python scripts/serve.py</code> 打开本页，点「刷新」会追加样板数据（保留旧数据，不访问外网）。也可运行 <code>python scripts/collect.py</code>。</p>
     </footer>
   </main>
   <script src="./snapshot.js"></script>

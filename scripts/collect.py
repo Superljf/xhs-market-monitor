@@ -1,43 +1,44 @@
 #!/usr/bin/env python3
-"""Fetch a new snapshot from a signed official or paid API, then refresh the page data."""
+"""Append local demo notes into the snapshot (same as page refresh)."""
 
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from dotenv import load_dotenv
-
-from collectors.merge import write_snapshot
-from collectors.paid_api import ConfigError, fetch_notes
+from collectors.merge import NOTES_PATH, merge_notes, write_snapshot
+from collectors.sample_data import generate_notes
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="通过已签约的官方或付费接口更新监测数据")
-    parser.add_argument("--dry-run", action="store_true", help="只请求并打印条数，不写文件")
+    parser = argparse.ArgumentParser(description="追加本地样板到快照（不覆盖旧数据）")
+    parser.add_argument("--count", type=int, default=15, help="本次新增条数，默认 15")
+    parser.add_argument("--replace", action="store_true", help="清空后重写（默认是追加）")
+    parser.add_argument("--dry-run", action="store_true", help="只打印，不写文件")
     args = parser.parse_args()
 
-    load_dotenv(ROOT / ".env")
-    try:
-        notes = fetch_notes()
-    except ConfigError as exc:
-        print(str(exc), file=sys.stderr)
-        print("签约并拿到接口文档后，把根地址和密钥写入 .env 再运行本脚本。", file=sys.stderr)
-        return 2
-    except Exception as exc:  # noqa: BLE001 — show the API error plainly
-        print(f"接口请求失败：{exc}", file=sys.stderr)
-        return 1
+    incoming = generate_notes(count=max(1, args.count))
+    if args.replace:
+        merged = incoming
+        existing_n = 0
+    else:
+        existing = []
+        if NOTES_PATH.exists():
+            existing = list((json.loads(NOTES_PATH.read_text(encoding="utf-8")).get("notes") or []))
+        existing_n = len(existing)
+        merged = merge_notes(existing, incoming)
 
     if args.dry_run:
-        print(f"拿到 {len(notes)} 条，未写入文件。")
+        print(f"将新增 {len(incoming)} 条，当前已有 {existing_n} 条，合并后约 {len(merged)} 条。")
         return 0
 
-    path = write_snapshot(notes)
-    print(f"已写入 {len(notes)} 条到 {path}，并同步更新 web/snapshot.js。")
+    path = write_snapshot(merged)
+    print(f"新增 {len(incoming)} 条，合计 {len(merged)} 条 -> {path}")
     return 0
 
 

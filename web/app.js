@@ -4,6 +4,19 @@
   const rows = document.getElementById("rows");
   const refreshBtn = document.getElementById("refresh");
   const statusEl = document.getElementById("status");
+  const buzzVibe = document.getElementById("buzz-vibe");
+  const buzzTags = document.getElementById("buzz-tags");
+  const buzzHot = document.getElementById("buzz-hot");
+  const queryInput = document.getElementById("query");
+
+  // 股市/债券常见讨论词，用来从标题和要点里抽出「在聊什么」
+  const THEME_WORDS = [
+    "A股", "沪指", "创业板", "北向", "红利", "白酒", "银行", "券商", "半导体", "新能源",
+    "成长", "反弹", "跳水", "洗盘", "满仓", "空仓", "抄底", "护盘", "定投", "指数",
+    "美股", "纳指", "英伟达", "AI", "外盘", "港股", "黄金", "美元",
+    "债市", "国债", "债基", "短债", "理财", "纯债", "信用债", "转债", "赎回", "久期",
+    "流动性", "资金面", "融资", "ETF", "逆回购", "货基",
+  ];
 
   let snapshot = window.XHS_SNAPSHOT || { notes: [], snapshot_at: "", disclaimer: "" };
   let notes = [];
@@ -90,17 +103,89 @@
     });
   }
 
+  function topEntries(counter, limit) {
+    return Object.keys(counter)
+      .map((key) => [key, counter[key]])
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh"))
+      .slice(0, limit);
+  }
+
+  function extractThemes(list) {
+    const counter = {};
+    list.forEach((n) => {
+      const text = [n.title, n.summary, (n.topics || []).join(" ")].join(" ");
+      THEME_WORDS.forEach((word) => {
+        if (text.indexOf(word) >= 0) counter[word] = (counter[word] || 0) + 1;
+      });
+      (n.topics || []).forEach((t) => {
+        counter[t] = (counter[t] || 0) + 1;
+      });
+    });
+    return topEntries(counter, 12);
+  }
+
+  function buildVibe(list, themes, sentiments) {
+    if (!list.length) return "当前没有可分析的笔记。配置接口后点刷新，看看社区在聊股市、债券什么。";
+    const total = list.length;
+    const topTheme = themes[0] ? themes[0][0] : "行情";
+    const second = themes[1] ? themes[1][0] : "";
+    const bear = sentiments["偏空"] || 0;
+    const wait = sentiments["观望"] || 0;
+    const bull = sentiments["偏多"] || 0;
+    let mood = "观望偏多";
+    if (bear >= wait && bear >= bull) mood = "偏谨慎/偏空";
+    else if (bull > bear && bull >= wait) mood = "偏乐观";
+    else if (wait >= bear && wait >= bull) mood = "观望为主";
+    const talk = second ? "「" + topTheme + "」「" + second + "」" : "「" + topTheme + "」";
+    return (
+      "这批 " + total + " 条公开笔记里，大家讨论较多的是 " + talk +
+      "，整体情绪" + mood +
+      "。下面标签可点，用来筛选标题和要点里出现的词。"
+    );
+  }
+
+  function renderBuzz() {
+    if (!buzzVibe || !buzzTags || !buzzHot) return;
+    const sentiments = countBy(notes, "sentiment");
+    const themes = extractThemes(notes);
+    buzzVibe.textContent = buildVibe(notes, themes, sentiments);
+    buzzTags.innerHTML = themes
+      .map(([word, count]) =>
+        '<button type="button" class="buzz-tag" data-word="' +
+        escapeHtml(word) +
+        '">' +
+        escapeHtml(word) +
+        "<strong>" +
+        count +
+        "</strong></button>"
+      )
+      .join("");
+
+    const hot = notes
+      .slice()
+      .sort((a, b) => (b.likes || 0) - (a.likes || 0) || String(b.published || "").localeCompare(String(a.published || "")))
+      .slice(0, 5);
+    buzzHot.innerHTML = hot
+      .map((n) => {
+        const title = n.url
+          ? '<a href="' + escapeHtml(n.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(n.title) + "</a>"
+          : escapeHtml(n.title);
+        return "<li>" + title + " · " + escapeHtml(n.sentiment || "未标注") + " · 赞 " + escapeHtml(n.likes || 0) + "</li>";
+      })
+      .join("");
+  }
+
   function renderMeta() {
     const sentiments = countBy(notes, "sentiment");
     const snapshotLabel = (snapshot.snapshot_at || "").replace("T", " ").replace("+08:00", " 亚洲/上海");
     document.getElementById("summary").textContent =
       (snapshotLabel ? "快照时间：" + snapshotLabel + "。" : "") +
-      "收录 " + notes.length + " 条公开笔记，可按主题和情绪筛选。" +
+      "收录 " + notes.length + " 条公开笔记，看社区在聊股市、债券什么。" +
       (snapshot.disclaimer ? " " + snapshot.disclaimer : "");
 
     const metrics = [
       ["公开笔记", String(notes.length)],
-      ["个人/自媒体", String(notes.filter((n) => n.account_type === "个人" || n.account_type === "自媒体").length)],
+      ["讨论主题词", String(extractThemes(notes).length)],
       ["观望", String(sentiments["观望"] || 0)],
       ["偏空", String(sentiments["偏空"] || 0)],
     ];
@@ -140,6 +225,7 @@
     if (sentiment !== "all" && !notes.some((n) => n.sentiment === sentiment)) sentiment = "all";
     rebuildFilters();
     renderMeta();
+    renderBuzz();
     renderTable();
   }
 
@@ -161,18 +247,18 @@
       refreshBtn.disabled = true;
       refreshBtn.textContent = "刷新中";
     }
-    setStatus("正在拉取最新快照…", "info");
+    setStatus("正在追加本地样板…", "info");
     try {
       const res = await fetch("/api/refresh", { method: "POST" });
       const payload = await res.json().catch(function () {
-        return { ok: false, error: "接口返回无法解析，请确认用 python scripts/serve.py 打开本页" };
+        return { ok: false, error: "返回无法解析，请确认用 python scripts/serve.py 打开本页" };
       });
       if (!res.ok || !payload.ok) {
         throw new Error(payload.error || ("刷新失败（HTTP " + res.status + "）"));
       }
       window.XHS_SNAPSHOT = payload.data;
       applySnapshot(payload.data);
-      setStatus(payload.message || "已更新。", "ok");
+      setStatus(payload.message || "样板已更新。", "ok");
     } catch (err) {
       setStatus(String((err && err.message) || err), "error");
     } finally {
@@ -208,7 +294,7 @@
     sentiment = btn.dataset.value;
     renderTable();
   });
-  document.getElementById("query").addEventListener("input", (e) => {
+  queryInput.addEventListener("input", (e) => {
     query = e.target.value;
     renderTable();
   });
@@ -216,7 +302,14 @@
     topic = "all";
     sentiment = "all";
     query = "";
-    document.getElementById("query").value = "";
+    queryInput.value = "";
+    renderTable();
+  });
+  buzzTags.addEventListener("click", (e) => {
+    const btn = e.target.closest(".buzz-tag");
+    if (!btn) return;
+    query = btn.dataset.word || "";
+    queryInput.value = query;
     renderTable();
   });
   applySnapshot(snapshot);

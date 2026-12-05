@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serve the monitor page locally, with optional refresh API."""
+"""Serve the monitor page locally, with sample-data refresh API."""
 
 from __future__ import annotations
 
@@ -35,15 +35,18 @@ def _read_snapshot() -> dict:
 
 
 def _refresh_snapshot() -> dict:
-    from dotenv import load_dotenv
+    """Refresh = append a new local demo batch; keep previous notes."""
+    from collectors.merge import merge_notes, write_snapshot
+    from collectors.sample_data import enrich_notes, generate_notes
 
-    from collectors.merge import write_snapshot
-    from collectors.paid_api import fetch_notes
-
-    load_dotenv(ROOT / ".env")
-    notes = fetch_notes()
-    write_snapshot(notes)
-    return _read_snapshot()
+    existing = enrich_notes(list((_read_snapshot().get("notes") or [])))
+    incoming = generate_notes(count=15)
+    merged = merge_notes(existing, incoming)
+    write_snapshot(merged)
+    data = _read_snapshot()
+    data["_added"] = len(incoming)
+    data["_total"] = len(merged)
+    return data
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -77,16 +80,18 @@ class Handler(SimpleHTTPRequestHandler):
             return
         try:
             data = _refresh_snapshot()
+            added = int(data.pop("_added", 0) or 0)
+            total = int(data.pop("_total", len(data.get("notes") or [])) or 0)
             status, body, ctype = _json_bytes(
-                {"ok": True, "message": f"已刷新 {len(data.get('notes') or [])} 条", "data": data}
+                {
+                    "ok": True,
+                    "message": f"新增 {added} 条，合计 {total} 条",
+                    "data": data,
+                }
             )
             self._send(status, body, ctype)
-        except Exception as exc:  # noqa: BLE001 — return API error to UI
-            # ConfigError and request errors both surface as readable messages.
-            from collectors.paid_api import ConfigError
-
-            status_code = 400 if isinstance(exc, ConfigError) else 502
-            status, body, ctype = _json_bytes({"ok": False, "error": str(exc)}, status=status_code)
+        except Exception as exc:  # noqa: BLE001
+            status, body, ctype = _json_bytes({"ok": False, "error": str(exc)}, status=500)
             self._send(status, body, ctype)
 
     def log_message(self, format: str, *args) -> None:  # noqa: A003
@@ -94,13 +99,13 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="本地打开舆论监测页（支持一键刷新）")
+    parser = argparse.ArgumentParser(description="本地打开舆论监测页（刷新=更新样板数据）")
     parser.add_argument("--port", type=int, default=4173)
     args = parser.parse_args()
     os.chdir(WEB)
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     print(f"监测页：http://127.0.0.1:{args.port}/")
-    print("刷新接口：POST /api/refresh （需配置 .env）")
+    print("刷新：POST /api/refresh（追加本地样板，保留旧数据，不访问外网）")
     print("这是舆论观察，不是投资建议。按 Ctrl+C 结束。")
     try:
         server.serve_forever()

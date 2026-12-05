@@ -8,13 +8,9 @@
 </head>
 <body>
   <main class="page">
-    <header class="hero">
-      <p class="kicker">舆论观察 · 不是投资建议</p>
-      <div class="hero-row">
-        <h1>小红书股市债券舆论监测</h1>
-        <button type="button" id="refresh" class="primary">刷新最新</button>
-      </div>
+    <header class="topbar">
       <p id="summary" class="lede"></p>
+      <button type="button" id="refresh">刷新</button>
       <p id="status" class="status" aria-live="polite"></p>
     </header>
 
@@ -49,7 +45,7 @@
     </section>
 
     <footer class="foot">
-      <p>数据为公开可见内容的抽样快照。本地用 <code>python scripts/serve.py</code> 打开后，点「刷新最新」会按 <code>.env</code> 配置的通用接口拉取并更新；也可手动运行 <code>python scripts/collect.py</code>。</p>
+      <p>本地工具：用 <code>python scripts/serve.py</code> 打开本页，配置 <code>.env</code> 后点「刷新」拉取最新；也可运行 <code>python scripts/collect.py</code>。</p>
     </footer>
   </main>
   <script src="./snapshot.js"></script>

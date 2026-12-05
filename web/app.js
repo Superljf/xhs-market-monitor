@@ -143,39 +143,57 @@
     renderTable();
   }
 
+  async function localApiReady() {
+    try {
+      const res = await fetch("/api/health", { method: "GET" });
+      if (!res.ok) return false;
+      const payload = await res.json();
+      return !!(payload && payload.ok);
+    } catch (err) {
+      return false;
+    }
+  }
+
   async function refreshFromApi() {
     if (refreshing) return;
     refreshing = true;
     if (refreshBtn) {
       refreshBtn.disabled = true;
-      refreshBtn.textContent = "刷新中…";
+      refreshBtn.textContent = "刷新中";
     }
-    setStatus("正在从已配置接口拉取最新快照…", "info");
+    setStatus("正在拉取最新快照…", "info");
     try {
       const res = await fetch("/api/refresh", { method: "POST" });
       const payload = await res.json().catch(function () {
-        return { ok: false, error: "接口返回无法解析" };
+        return { ok: false, error: "接口返回无法解析，请确认用 python scripts/serve.py 打开本页" };
       });
       if (!res.ok || !payload.ok) {
         throw new Error(payload.error || ("刷新失败（HTTP " + res.status + "）"));
       }
       window.XHS_SNAPSHOT = payload.data;
       applySnapshot(payload.data);
-      setStatus(payload.message || "已更新为最新快照。", "ok");
+      setStatus(payload.message || "已更新。", "ok");
     } catch (err) {
-      const msg = String((err && err.message) || err);
-      if (msg.indexOf("Failed to fetch") >= 0 || msg.indexOf("NetworkError") >= 0) {
-        setStatus("刷新需要本地服务：请运行 python scripts/serve.py，并配置 .env。", "error");
-      } else {
-        setStatus(msg, "error");
-      }
+      setStatus(String((err && err.message) || err), "error");
     } finally {
       refreshing = false;
       if (refreshBtn) {
         refreshBtn.disabled = false;
-        refreshBtn.textContent = "刷新最新";
+        refreshBtn.textContent = "刷新";
       }
     }
+  }
+
+  async function setupLocalRefresh() {
+    if (!refreshBtn) return;
+    const ready = await localApiReady();
+    if (!ready) {
+      refreshBtn.hidden = true;
+      setStatus("请用 python scripts/serve.py 本地打开后再刷新。", "info");
+      return;
+    }
+    refreshBtn.hidden = false;
+    refreshBtn.addEventListener("click", refreshFromApi);
   }
 
   topicBox.addEventListener("click", (e) => {
@@ -201,9 +219,6 @@
     document.getElementById("query").value = "";
     renderTable();
   });
-  if (refreshBtn) {
-    refreshBtn.addEventListener("click", refreshFromApi);
-  }
-
   applySnapshot(snapshot);
+  setupLocalRefresh();
 })();
